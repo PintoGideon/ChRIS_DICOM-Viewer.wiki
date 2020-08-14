@@ -20,3 +20,20 @@ Steps to display an image:
 6. Load an image using the loadImage() api.
 
 7. Display the image using the displayImage() api
+
+### Image Loader
+
+An ImageLoader is a JS plugin responsible for taking an ImageId for an image and returning the corresponding pixel data for that image to cornerstone.
+
+General Flow to the image id:
+
+1. ImageLoaders register themselves with cornerstone to load specific ImageId url schemes.
+
+2. The application requests to load an image using the loadImage() api.
+
+3. The ImageLoader will return a promise which will resolve with the corresponding Image Object once it has obtained the pixel data.
+
+
+
+
+
